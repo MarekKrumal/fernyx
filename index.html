@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Odpočet do 25. 9. 2025 — Něco VELKÝHO se blíží</title>
+    <meta
+      name="description"
+      content="Extrémně nahypovaný odpočet do 25. září 2025. Připrav se na něco VELKÉHO!"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Animované pozadí -->
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+
+    <main class="hero" role="main">
+      <h1 class="title" aria-live="polite">
+        <span class="spark">NĚCO</span> <span class="mega">VELKÝHO</span> SE
+        BLÍŽÍ
+      </h1>
+      <p class="subtitle">Odpočet do <strong>25. září 2025</strong></p>
+
+      <section class="countdown" aria-label="Odpočet">
+        <div class="time-box">
+          <div class="num" id="days">0</div>
+          <div class="label">Dny</div>
+        </div>
+        <div class="time-box">
+          <div class="num" id="hours">0</div>
+          <div class="label">Hodiny</div>
+        </div>
+        <div class="time-box">
+          <div class="num" id="minutes">0</div>
+          <div class="label">Minuty</div>
+        </div>
+        <div class="time-box">
+          <div class="num" id="seconds">0</div>
+          <div class="label">Sekundy</div>
+        </div>
+      </section>
+
+      <div class="hype">
+        <div class="hype-head">
+          <span>HYPE</span>
+          <span id="hypePct">0%</span>
+        </div>
+        <div class="hype-bar">
+          <div id="hypeFill"></div>
+        </div>
+      </div>
+
+      <div class="cta">
+        <button id="boostBtn" class="btn">🚀 ZVÝŠIT HYPE</button>
+      </div>
+
+      <p class="date-note">Cíl: 25/09/2025 00:00 (místní čas)</p>
+    </main>
+
+    <div id="drop" class="drop" aria-hidden="true">JE TO TADY!</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
